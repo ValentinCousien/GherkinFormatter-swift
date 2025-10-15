@@ -28,13 +28,13 @@ GherkinFormatter Swift is a Swift implementation of a Gherkin feature file forma
 
 ```bash
 # Download the script
-curl -O https://raw.githubusercontent.com/ValentinCousien/GherkinFormatter-swift/master/ghokin.swift
+curl -O https://raw.githubusercontent.com/ValentinCousien/GherkinFormatter-swift/master/gherkin_formatter.swift
 
 # Make it executable
-chmod +x ghokin.swift
+chmod +x gherkin_formatter.swift
 
 # Optionally, move to a directory in your PATH
-sudo mv ghokin.swift /usr/local/bin/gherkin-format
+sudo mv gherkin_formatter.swift /usr/local/bin/gherkin-format
 ```
 
 ### Building from source
@@ -45,7 +45,7 @@ git clone https://github.com/ValentinCousien/GherkinFormatter-swift.git
 cd GherkinFormatter-swift
 
 # The script is ready to use
-./ghokin.swift --help
+./gherkin_formatter.swift --help
 ```
 
 ## Usage
@@ -54,33 +54,33 @@ cd GherkinFormatter-swift
 
 ```bash
 # Format a file and output to stdout
-./ghokin.swift fmt stdout features/test.feature
+./gherkin_formatter.swift fmt stdout features/test.feature
 
 # Read from stdin
-cat features/test.feature | ./ghokin.swift fmt stdout
+cat features/test.feature | ./gherkin_formatter.swift fmt stdout
 ```
 
 ### Format and replace
 
 ```bash
 # Format and replace a single file
-./ghokin.swift fmt replace features/test.feature
+./gherkin_formatter.swift fmt replace features/test.feature
 
 # Format all .feature files in a directory
-./ghokin.swift fmt replace features/
+./gherkin_formatter.swift fmt replace features/
 
 # Use custom file extensions
-./ghokin.swift fmt replace features/ -e feature,spec
+./gherkin_formatter.swift fmt replace features/ -e feature,spec
 ```
 
 ### Check formatting
 
 ```bash
 # Check if a file is properly formatted
-./ghokin.swift check features/test.feature
+./gherkin_formatter.swift check features/test.feature
 
 # Check all files in a directory
-./ghokin.swift check features/
+./gherkin_formatter.swift check features/
 ```
 
 ## Configuration
@@ -148,7 +148,7 @@ Supports multiple Gherkin languages:
 
 ```
 Usage:
-  ghokin.swift [command]
+  gherkin_formatter.swift [command]
 
 Available Commands:
   check       Check a file/folder is well formatted
@@ -166,7 +166,7 @@ Flags:
 Format stdin or a file and dump the result on stdout
 
 Usage:
-  ghokin.swift fmt stdout [file path]
+  gherkin_formatter.swift fmt stdout [file path]
 ```
 
 ### fmt replace
@@ -175,7 +175,7 @@ Usage:
 Format and replace a file or a pool of files in folder
 
 Usage:
-  ghokin.swift fmt replace [file or folder path]
+  gherkin_formatter.swift fmt replace [file or folder path]
 
 Flags:
   -e, --extensions   Define file extensions to use (default: feature)
@@ -187,7 +187,7 @@ Flags:
 Check a file/folder is well formatted
 
 Usage:
-  ghokin.swift check [file or folder path]
+  gherkin_formatter.swift check [file or folder path]
 
 Flags:
   -e, --extensions   Define file extensions to use (default: feature)
